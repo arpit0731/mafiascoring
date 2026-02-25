@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+geoalchemy2
+psycopg2-binary
+asyncpg
+qdrant-client
+python-dotenv
+pydantic-settings
+httpx
+shapely
+Pillow
+python-multipart
+beautifulsoup4
